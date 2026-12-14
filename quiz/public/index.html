@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orbitly · Planet quiz</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="ringed"></div>
+      <div class="horizon"></div>
+    </div>
+    <header>
+      <strong><span aria-hidden="true">🪐</span> Orbitly</strong>
+      <button id="display">Aa &nbsp; Display</button>
+    </header>
+    <dialog aria-labelledby="prefs">
+      <form method="dialog">
+        <h2 id="prefs">Display settings</h2>
+        <label
+          >Text size<select id="size">
+            <option value="100">Standard</option>
+            <option value="125">Large</option>
+            <option value="150">Extra large</option>
+          </select></label
+        >
+        <label
+          >Colours<select id="theme">
+            <option value="night">Midnight</option>
+            <option value="day">Daylight</option>
+            <option value="contrast">High contrast</option>
+          </select></label
+        >
+        <label><input type="checkbox" id="motion" /> Reduce motion</label>
+        <button class="primary">Done</button>
+      </form>
+    </dialog>
+    <main>
+      <section id="view">Opening Orbitly…</section>
+      <p role="alert" id="error"></p>
+    </main>
+  </body>
+</html>
